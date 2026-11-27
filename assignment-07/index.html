@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="images/favicon-02.png" type="image/png">
+        <link href="mini-table.css" rel="stylesheet">
+        <title>Student results and class timetable</title>
+    </head>
+    <body>
+        <h1>Student results and class timetable</h1>
+        <h2>Assignment 2.7 A</h2>
+
+        <table>
+            <caption>Table 1: Student Examination Results</caption>
+
+            <thead>
+                <tr>
+                    <th>Student</th>
+                    <th>HTML</th>
+                    <th>CSS</th>
+                    <th>JavaScript</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <th>Ada</th>
+                    <td>82</td>
+                    <td>71</td>
+                    <td>69</td>
+                    <td>222</td>
+                </tr>
+
+                <tr>
+                    <th>Musa</th>
+                    <td>75</td>
+                    <td>81</td>
+                    <td>74</td>
+                    <td>230</td>
+                </tr>
+
+                <tr>
+                    <th>Grace</th>
+                    <td>91</td>
+                    <td>88</td>
+                    <td>80</td>
+                    <td>259</td>
+                </tr>
+            </tbody>
+
+            <!-- 
+                Since the task requires us to show our use of tfoot, 
+                I decided proactively to create one to add to the table 
+                as the vertical individual student's column can't be made to stand into a semantic table footer
+            -->
+            <tfoot>
+                <tr>
+                    <th>Class Total</th>
+                    <td>248</td>
+                    <td>240</td>
+                    <td>223</td>
+                    <td>&nbsp;</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Assignment 2.7 B</h2>
+        <table>
+            <caption>Table 2: Weekly Class Timetable</caption>
+            
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>8am - 10am</td>
+                    <td colspan="2">Mathematics</td>
+                    <td rowspan="2">Biology</td>
+                    <td>Chemistry</td>
+                    <td>Physics</td>
+                </tr>
+
+                <tr>
+                    <td>10am - 12pm</td>
+                    <td>English</td>
+                    <td>Chemistry</td>
+                    <td>Physics</td>
+                    <td>Mathematics</td>
+                </tr>
+
+                <tr>
+                    <td>12pm - 2pm</td>
+                    <td>Biology</td>
+                    <td>Physics</td>
+                    <td>English</td>
+                    <td>Mathematics</td>
+                    <td>Chemistry</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

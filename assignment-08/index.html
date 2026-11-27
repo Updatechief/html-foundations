@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>Updatechief Mentorship Application Form</title>
+    </head>
+
+    <body>
+        <h1>UpdateChief Mentorship Application Form</h1>
+        <p>Welcome to our my mentorship program which prepares you for the journey as professional software developer</p>
+
+        <form action="/assignment-07/index.html" method="get">
+            <h2>Register for the Mentorship Program</h2>
+
+            <p>
+                <label for="fname">Full Name:</label>
+                <input type="text" name="full name" id="fname" required minlength="3" maxlength="10">
+            </p>
+
+            <p>
+                <label for="electronicmail">Email:</label>
+                <input type="email" name="email" id="electronicmail" autocomplete="email" required>
+            </p>
+
+            <p>
+                <label for="pnumber">Phone:</label>
+                <input type="tel" name="phonenumber" id="pnumber" required>
+            </p>
+
+            <p>
+                <label for="dob">Date of birth:</label>
+                <input type="date" name="date of birth" id="dob" min="11/22/2008" max="11/22/1986" required>
+            </p>
+
+            <fieldset>
+                <legend>Gender</legend>
+                <div>
+                    <input type="radio" name="gender" value="male" id="ml" checked>
+                    <label for="ml">Male</label>
+
+                    <input type="radio" id="fml" name="gender" value="female">
+                    <label for="fml">Female</label>
+
+                    <input type="radio" id="nb" name="gender" value="non-binary">
+                    <label for="nb">Non-Binary</label>
+
+                    <input type="radio" id="pnti" name="gender" value="prefer not to identify">
+                    <label for="pnti">Prefer not to identify</label>
+                </div>
+            </fieldset>
+
+           <fieldset>
+                <legend>Area Of Interest</legend>
+
+                <div>
+                    <input type="checkbox" id="wd" name="web design">
+                    <label for="wd">Web Design</label>
+
+                    <input type="checkbox" id="jvs" name="javascript">
+                    <label for="jvs">Javascript</label>
+
+                    <input type="checkbox" id="bandd" name="backend">
+                    <label for="bandd">Backend & Databases</label>
+
+                    <input type="checkbox" id="ui/ux" name="ui/ux design">
+                    <label for="ui/ux">UI/UX Design</label>
+
+                    <input type="checkbox" id="madev" name="mobile app development">
+                    <label for="madev">Mobile App Development</label>
+
+                    <input type="checkbox" id="dandai" name="data and ai">
+                    <label for="dandai">Data & AI</label>
+
+                    <input type="checkbox" id="cs" name="cybersecurity">
+                    <label for="cs">Cybersecurity</label>
+                </div>
+           </fieldset>
+
+           <p>
+                <label for="experience-level">Current Experience Level</label>
+                <select name="current experience level" id="experience-level">
+                    <option value="">--Please select an option--</option>
+                    <option value="beginner">Beginner: no coding experience yet</option>
+                    <option value="basic">Basic: tutorial and small exercise</option>
+                    <option value="intermediate">Intermediate: built small pages & apps</option>
+                    <option value="advance">Advance; code regularly</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="learning-track">Preferred Learning Track</label>
+                <select name="preferred learning track" id="learning-track">
+                    <option value="">--Please select an option--</option>
+                    <option value="frontend">Frontend Development</option>
+                    <option value="backend">Backend Development</option>
+                    <option value="fullstack">Full-stack Development</option>
+                    <option value="ui/ux">UI/UX Design</option>
+                    <option value="mobile">Mobile App Development</option>
+                    <option value="data-ai">Data & AI</option>
+                    <option value="cybersecurity">Cybersecurity</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="ghp-url">GitHub profile URL</label>
+                <input type="url" id="ghp-url" name="github profile url">
+            </p>
+
+            <p>
+                <label for="why">Reason for joining: </label>
+                <textarea id="why" name="reason" rows="4" cols="32" minlength="50" maxlength="400"></textarea>
+            </p>
+
+            <fieldset>
+                <legend>Availability</legend>
+                
+                <div>
+                    <input type="radio" name="availability" value="weekdays-morning" id="wk" checked>
+                    <label for="wk">Weekdays mornings</label>
+
+                    <input type="radio" id="we" name="availability" value="weekdays-evening">
+                    <label for="we">Weekdays evening</label>
+
+                    <input type="radio" id="wend" name="availability" value="weekends">
+                    <label for="wend">Weekends</label>
+
+                    <input type="radio" id="flex" name="availability" value="flexible">
+                    <label for="flex">Flexible</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Agreement to mentorship rules</legend>
+
+                <div>
+                    <input type="checkbox" id="atmr" name="agreement" required>
+                    <label for="atmr">I have read and agree to follow the mentorship rules.</label>
+                </div>
+            </fieldset>
+
+            <p>
+                <button type="submit">Register Now</button>
+            </p>
+        </form>
+    </body>
+</html>
