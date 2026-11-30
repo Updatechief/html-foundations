@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Apply to serve in one of our ministries.">
+        <title>Join a ministry | Hillcrest Community Church</title>
+        <link rel="icon" href="icons/church.png" type="image/png">
+    </head>
+
+    <body>
+
+        <header>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../service.html">Services</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li><a href="application.html" aria-current="page">Apply</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Join a ministry</h1>
+
+            <p>
+                Complete this form to apply to serve in one of our ministries.
+                A leader will contact you within a week.
+                We only ask for the information we need.
+            </p>
+
+            <p>
+                <strong>Important:</strong> Please do not enter passwords,
+                bank details or any other sensitive information.
+                We use your details only to contact you about your application.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Your details</legend>
+
+                    <p>
+                        <label for="fullname">Full name</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            autocomplete="name"
+                            minlength="2"
+                            maxlength="10"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email">Email address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone number (optional)</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            autocomplete="tel"
+                        >
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Where would you like to serve?</legend>
+
+                    <p>
+                        <label for="ministry">Preferred ministry</label>
+                        <select id="ministry" name="ministry" required>
+                            <option value="">Choose a ministry</option>
+                            <option value="choir">Choir</option>
+                            <option value="welcome-team">Welcome team</option>
+                            <option value="childrens-ministry">Children's ministry</option>
+                            <option value="youth-fellowship">Youth fellowship</option>
+                            <option value="media-team">Media team</option>
+                            <option value="community-outreach">Community outreach</option>
+                        </select>
+                    </p>
+
+                    <p>Are you new to Hillcrest?</p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="first-time"
+                            name="membership-status"
+                            value="first-time-visitor"
+                            required
+                        >
+                        <label for="first-time">I am a first-time visitor</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="sometimes"
+                            name="membership-status"
+                            value="attend-sometimes"
+                        >
+                        <label for="sometimes">I attend sometimes</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="regular"
+                            name="membership-status"
+                            value="regular-member"
+                        >
+                        <label for="regular">I am a regular member</label>
+                    </p>
+
+                    <p>Days you are available (choose all that apply)</p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="sunday"
+                            name="availability[]"
+                            value="sunday-morning"
+                        >
+                        <label for="sunday">Sunday morning</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="wednesday"
+                            name="availability[]"
+                            value="wednesday-evening"
+                        >
+                        <label for="wednesday">Wednesday evening</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="friday"
+                            name="availability[]"
+                            value="friday-evening"
+                        >
+                        <label for="friday">Friday evening</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="saturday"
+                            name="availability[]"
+                            value="first-saturday"
+                        >
+                        <label for="saturday">First Saturday of the month</label>
+                    </p>
+
+                    <p>
+                        <label for="reason">Tell us why you would like to serve</label>
+                    </p>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="5"
+                        cols="40"
+                        maxlength="500"
+                        placeholder="Tell us why you would like to serve..."
+                    ></textarea>
+
+                    <p>Up to 500 characters.</p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Agreement</legend>
+
+                    <input
+                        type="checkbox"
+                        id="agreement"
+                        name="agreement"
+                        value="agreed"
+                        required
+                    >
+
+                    <label for="agreement">
+                        I agree that Hillcrest Community Church may contact me
+                        about my application.
+                    </label>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Send application</button>
+                </p>
+
+            </form>
+
+            <p>
+                <a href="../service.html">Back to Services</a>
+            </p>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Hillcrest Community Church</p>
+            <p><a href="../contact.html">Contact us</a></p>
+        </footer>
+
+    </body>
+</html>
